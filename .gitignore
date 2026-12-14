@@ -53,3 +53,6 @@ excluded/
 handoff.txt
 backlog.txt
 backup.txt
+
+# Local scratch.
+/tmp/
